@@ -1,0 +1,25 @@
+(
+echo # IDE-uri
+echo .idea/
+echo .vscode/
+echo.
+echo # Compilare STM32 / GCC
+echo build/
+echo *.o
+echo *.d
+echo *.elf
+echo *.bin
+echo *.hex
+echo *.map
+echo *.lst
+echo.
+echo # Python
+echo __pycache__/
+echo *.py[cod]
+echo venv/
+echo .venv/
+echo.
+echo # Windows
+echo Thumbs.db
+echo desktop.ini
+) > .gitignore
